@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/boxicons.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Compare Properties | Gugent</title>
+    <style>
+        .compare-table thead th {
+            background-color: #f8f9fa;
+            border-top: none;
+            vertical-align: top;
+        }
+        .property-img-sm {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        .feature-label {
+            background-color: #eef2f7;
+            font-weight: 700;
+            width: 200px;
+            color: #495057;
+        }
+        .sticky-col {
+            position: sticky;
+            left: 0;
+            background-color: #eef2f7 !important;
+            z-index: 10;
+        }
+        .check-icon { color: #198754; font-size: 1.2rem; }
+        .cross-icon { color: #dc3545; font-size: 1.2rem; }
+    </style>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="index.html">Gugent<span class="text-primary">.</span></a>
+          <a href="index.html" class="btn btn-outline-primary btn-sm">Add More to Compare</a>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="mb-4 text-center">
+            <h2 class="fw-bold">Property Comparison</h2>
+            <p class="text-muted">Compare features, prices, and locations side-by-side.</p>
+        </div>
+
+        <div class="scroll-hint d-md-none">
+            <i class='bx bx-left-arrow-alt'></i> Swipe left to see more properties <i class='bx bx-right-arrow-alt'></i>
+        </div>
+
+        <div class="card border-0 shadow-sm overflow-hidden">
+            ...
+        </div>
+
+        <div class="card border-0 shadow-sm overflow-hidden">
+            <div class="table-responsive">
+                <table class="table compare-table mb-0">
+                    <thead>
+                        <tr>
+                            <th class="feature-label sticky-col">Features</th>
+                            <th>
+                                <img src="img/house1.webp" class="property-img-sm" alt="Property">
+                                <h6 class="fw-bold mb-1">Modern 3 Bedroom Flat</h6>
+                                <p class="small text-muted mb-2">Shelter Afrique, Uyo</p>
+                                <a href="property-details.html" class="btn btn-primary btn-sm w-100">View Details</a>
+                            </th>
+                            <th>
+                                <img src="img/house2.jpg" class="property-img-sm" alt="Property">
+                                <h6 class="fw-bold mb-1">Luxury Serviced Apartment</h6>
+                                <p class="small text-muted mb-2">Lekki Phase 1, Lagos</p>
+                                <a href="property-details.html" class="btn btn-primary btn-sm w-100">View Details</a>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="feature-label sticky-col">Price</td>
+                            <td class="fw-bold text-primary">₦1,500,000/yr</td>
+                            <td class="fw-bold text-primary">₦4,500,000/yr</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-label sticky-col">Bedrooms</td>
+                            <td>3 Bedrooms</td>
+                            <td>3 Bedrooms</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-label sticky-col">Bathrooms</td>
+                            <td>3 Bathrooms</td>
+                            <td>4 Bathrooms</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-label sticky-col">Service Charge</td>
+                            <td>None</td>
+                            <td>₦500,000/yr</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-label sticky-col">Power Supply</td>
+                            <td>PHCN + Generator Space</td>
+                            <td>24/7 Guaranteed Power</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-label sticky-col">Security</td>
+                            <td><i class='bx bxs-check-circle check-icon'></i> Fenced & Gated</td>
+                            <td><i class='bx bxs-check-circle check-icon'></i> Armed Security</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-label sticky-col">Water Source</td>
+                            <td>Borehole</td>
+                            <td>Central Treated Water</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-label sticky-col">Tiled Interior</td>
+                            <td><i class='bx bxs-check-circle check-icon'></i> Yes</td>
+                            <td><i class='bx bxs-check-circle check-icon'></i> Yes</td>
+                        </tr>
+                        <tr>
+                            <td class="feature-label sticky-col">Action</td>
+                            <td><button class="btn btn-outline-danger btn-sm w-100">Remove</button></td>
+                            <td><button class="btn btn-outline-danger btn-sm w-100">Remove</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+        <div class="mt-4 text-center">
+            <p class="text-muted small">Comparison data is based on information provided by verified agents.</p>
+        </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>

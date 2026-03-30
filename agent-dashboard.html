@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/boxicons.min.css">
+    <link rel="stylesheet" href="./css/owl.carousel.min.css">
+    <link rel="stylesheet" href="./css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Gugent — Agent Control Center</title>
+    <style>
+        :root { --sidebar-bg: #ffffff; --main-bg: #f4f7f6; --accent: #0d6efd; }
+        body { background-color: var(--main-bg); overflow-x: hidden; }
+        .sidebar { width: 260px; height: 100vh; position: fixed; background: var(--sidebar-bg); border-right: 1px solid #e3e6f0; transition: all 0.3s; z-index: 1000; }
+        .nav-link { color: #5a5c69; padding: 12px 20px; display: flex; align-items: center; border-radius: 8px; margin: 4px 15px; transition: 0.3s; }
+        .nav-link i { font-size: 1.2rem; margin-right: 12px; }
+        .nav-link:hover, .nav-link.active { background-color: #f8f9fc; color: var(--accent); font-weight: 600; }
+        .main-content { margin-left: 260px; padding: 30px; transition: all 0.3s; }
+        .stat-card { border: none; border-radius: 12px; transition: transform 0.2s; border-left: 4px solid var(--accent); }
+        .stat-card:hover { transform: translateY(-5px); }
+        .verified-badge { background: #e1fcef; color: #0f5132; padding: 2px 8px; border-radius: 20px; font-size: 11px; font-weight: bold; }
+        @media (max-width: 992px) { .sidebar { margin-left: -260px; } .main-content { margin-left: 0; } }
+    </style>
+  </head>
+  <body>
+
+    <div class="sidebar">
+        <div class="p-4">
+            <a class="navbar-brand fw-bold fs-3" href="#">Gugent<span class="text-primary">.</span></a>
+            <div class="mt-3 d-flex align-items-center p-2 bg-light rounded">
+                <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center me-2" style="width:40px; height:40px;">UV</div>
+                <div>
+                    <p class="mb-0 small fw-bold">Victor Umoh <i class='bx bxs-badge-check text-primary'></i></p>
+                    <span class="text-muted" style="font-size: 10px;">PRO AGENT</span>
+                </div>
+            </div>
+        </div>
+        <nav class="nav flex-column">
+            <a href="#" class="nav-link active"><i class='bx bxs-dashboard'></i> Overview</a>
+            <a href="#" class="nav-link"><i class='bx bx-home-heart'></i> My Listings</a>
+            <a href="#" class="nav-link"><i class='bx bx-user-voice'></i> Leads <span class="badge bg-danger ms-auto">4</span></a>
+            <a href="#" class="nav-link"><i class='bx bx-calendar-check'></i> Inspections</a>
+            <a href="#" class="nav-link"><i class='bx bx-line-chart'></i> Analytics</a>
+            <a href="#" class="nav-link"><i class='bx bx-wallet'></i> Earnings</a>
+            <hr class="mx-3">
+            <a href="#" class="nav-link"><i class='bx bx-cog'></i> Settings</a>
+            <a href="#" class="nav-link text-danger"><i class='bx bx-log-out'></i> Logout</a>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        
+        <header class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+                <h3 class="fw-bold">Agent Dashboard</h3>
+                <p class="text-muted">Monitor your property performance and leads.</p>
+            </div>
+            <div class="d-flex gap-2">
+                <button class="btn btn-outline-primary"><i class='bx bx-share-alt'></i> Share Profile</button>
+                <button class="btn btn-primary"><i class='bx bx-plus'></i> Add Listing</button>
+            </div>
+        </header>
+
+        <div id="successAlert" class="position-fixed top-0 end-0 p-3" style="z-index: 2000; display: none;">
+        <div class="card border-0 shadow-lg bg-success text-white" style="width: 300px;">
+            <div class="card-body d-flex align-items-center">
+            <i class='bx bxs-check-circle fs-1 me-3'></i>
+            <div>
+                <h6 class="mb-0 fw-bold">Published!</h6>
+                <small>Your property is now live.</small>
+            </div>
+            <button type="button" class="btn-close btn-close-white ms-auto" onclick="document.getElementById('successAlert').style.display='none'"></button>
+            </div>
+        </div>
+        </div>
+
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#addPropertyModal">
+            <i class='bx bx-plus'></i> Add Listing
+        </button>
+
+        <div class="row g-3 mb-4">
+            <div class="col-md-3 col-6">
+                <div class="card stat-card shadow-sm p-3">
+                    <small class="text-muted fw-bold">TOTAL LISTINGS</small>
+                    <h3 class="fw-bold mb-0">24</h3>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="card stat-card shadow-sm p-3 border-primary">
+                    <small class="text-muted fw-bold">TOTAL VIEWS</small>
+                    <h3 class="fw-bold mb-0 text-primary">1.2k</h3>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="card stat-card shadow-sm p-3 border-success">
+                    <small class="text-muted fw-bold">DEALS CLOSED</small>
+                    <h3 class="fw-bold mb-0 text-success">08</h3>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="card stat-card shadow-sm p-3 border-warning">
+                    <small class="text-muted fw-bold">RATING</small>
+                    <h3 class="fw-bold mb-0 text-warning">4.9 <i class='bx bxs-star fs-5'></i></h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-sm p-4 rounded-4 mb-4">
+                    <div class="d-flex justify-content-between mb-3">
+                        <h5 class="fw-bold">Performance Analytics</h5>
+                        <select class="form-select form-select-sm w-auto">
+                            <option>Last 30 Days</option>
+                        </select>
+                    </div>
+                    <div class="bg-light rounded d-flex align-items-center justify-content-center" style="height: 300px;">
+                        <p class="text-muted"><i class='bx bx-bar-chart-alt-2'></i> Chart: Property Views vs Leads Generated</p>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-4">
+                    <div class="p-4 border-bottom d-flex justify-content-between align-items-center">
+                        <h5 class="fw-bold mb-0">Active Listings</h5>
+                        <a href="#" class="btn btn-sm btn-light">View All</a>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table align-middle mb-0">
+                            <thead class="bg-light">
+                                <tr>
+                                    <th class="ps-4">Property</th>
+                                    <th>Price</th>
+                                    <th>Views</th>
+                                    <th>Leads</th>
+                                    <th>Status</th>
+                                    <th class="text-end pe-4">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="ps-4">
+                                        <div class="d-flex align-items-center">
+                                            <img src="img/house1.webp" class="rounded me-2" width="40" height="40" style="object-fit: cover;">
+                                            <div>
+                                                <p class="mb-0 fw-bold small">3 Bed Flat, Uyo</p>
+                                                <span class="text-muted small" style="font-size: 10px;">Ref: #9021</span>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="small fw-bold">₦1.5M</td>
+                                    <td class="small">432</td>
+                                    <td><span class="badge bg-soft-primary text-primary">12</span></td>
+                                    <td><span class="badge bg-success">For Rent</span></td>
+                                    <td class="text-end pe-4">
+                                        <button class="btn btn-sm text-primary"><i class='bx bx-edit-alt'></i></button>
+                                        <button class="btn btn-sm text-danger"><i class='bx bx-trash'></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm rounded-4 mb-4">
+                    <div class="p-4 border-bottom">
+                        <h5 class="fw-bold mb-0">Upcoming Inspections</h5>
+                    </div>
+                    <div class="p-3">
+                        <div class="d-flex align-items-center mb-3 p-2 bg-light rounded">
+                            <div class="bg-white p-2 rounded text-center me-3 shadow-sm" style="min-width: 50px;">
+                                <span class="d-block fw-bold text-primary">14</span>
+                                <small class="text-muted" style="font-size: 10px;">MAR</small>
+                            </div>
+                            <div class="flex-grow-1">
+                                <p class="mb-0 fw-bold small">Samuel Okon</p>
+                                <span class="text-muted small">10:30 AM • 3 Bed Flat</span>
+                            </div>
+                            <button class="btn btn-sm btn-primary px-2"><i class='bx bx-check'></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-4 mb-4 bg-dark text-white">
+                    <div class="p-4">
+                        <h6 class="text-secondary small fw-bold">AVAILABLE EARNINGS</h6>
+                        <h2 class="fw-bold mb-3">₦420,500.00</h2>
+                        <div class="d-flex justify-content-between small text-secondary mb-3">
+                            <span>Pending: ₦50,000</span>
+                            <span>Sold: 12 Props</span>
+                        </div>
+                        <button class="btn btn-primary w-100 py-2">Withdraw to Bank</button>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm rounded-4 p-4">
+                    <h5 class="fw-bold mb-3">Boost Listings</h5>
+                    <p class="text-muted small">Promoted properties get 5x more leads.</p>
+                    <div class="d-grid gap-2">
+                        <button class="btn btn-outline-success btn-sm"><i class='bx bxl-whatsapp'></i> Share to WhatsApp Status</button>
+                        <button class="btn btn-outline-primary btn-sm"><i class='bx bxl-facebook-circle'></i> Auto-Post to Facebook</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="modal fade" id="addPropertyModal" tabindex="-1" aria-labelledby="addPropertyModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-primary text-white">
+            <h5 class="modal-title fw-bold" id="addPropertyModalLabel">List New Property</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+            <form id="propertyForm">
+            <div class="row g-3">
+                <div class="col-md-12">
+                <label class="form-label fw-bold small">Property Title</label>
+                <input type="text" class="form-control" placeholder="e.g. Modern 3 Bedroom Flat with BQ">
+                </div>
+                <div class="col-md-6">
+                <label class="form-label fw-bold small">Price (₦)</label>
+                <input type="number" class="form-control" placeholder="500,000">
+                </div>
+                <div class="col-md-6">
+                <label class="form-label fw-bold small">Category</label>
+                <select class="form-select">
+                    <option>For Rent</option>
+                    <option>For Sale</option>
+                    <option>Shortlet</option>
+                </select>
+                </div>
+
+                <div class="col-md-12 mt-4">
+                <label class="form-label fw-bold small">Property Images & Video</label>
+                <div class="border-dashed border-2 p-4 text-center rounded-3 bg-light" style="border: 2px dashed #ccc;">
+                    <i class='bx bx-cloud-upload fs-1 text-muted'></i>
+                    <p class="mb-0 small text-muted">Drag & drop photos here or click to browse</p>
+                    <input type="file" class="form-control mt-2" multiple accept="image/*,video/*">
+                </div>
+                </div>
+
+                <div class="col-md-12 mt-4">
+                <label class="form-label fw-bold small">Location (Google Maps Integration)</label>
+                <div class="input-group mb-2">
+                    <span class="input-group-text"><i class='bx bx-map-pin'></i></span>
+                    <input type="text" class="form-control" placeholder="Enter full address in Nigeria">
+                </div>
+                <div class="bg-secondary text-white rounded-3 d-flex align-items-center justify-content-center" style="height: 200px;">
+                    <div class="text-center">
+                    <i class='bx bx-map fs-2'></i>
+                    <p class="small mb-0">Map Preview Loading...</p>
+                    </div>
+                </div>
+                </div>
+
+                <div class="col-md-4 mt-3">
+                <label class="form-label fw-bold small">Bedrooms</label>
+                <input type="number" class="form-control" placeholder="3">
+                </div>
+                <div class="col-md-4 mt-3">
+                <label class="form-label fw-bold small">Bathrooms</label>
+                <input type="number" class="form-control" placeholder="2">
+                </div>
+                <div class="col-md-4 mt-3">
+                <label class="form-label fw-bold small">Total Units</label>
+                <input type="number" class="form-control" placeholder="1">
+                </div>
+
+                <div class="col-md-12">
+                <label class="form-label fw-bold small">Description</label>
+                <textarea class="form-control" rows="4" placeholder="Mention features like: constant light, fenced, bore-hole, etc."></textarea>
+                </div>
+            </div>
+            </form>
+        </div>
+        <div class="modal-footer bg-light">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+            <button type="button" class="btn btn-primary px-4">Publish Property</button>
+        </div>
+        </div>
+    </div>
+    </div>
+        <script>
+  // Select the "Publish Property" button inside your Modal
+  const publishBtn = document.querySelector('#addPropertyModal .btn-primary');
+  const successAlert = document.getElementById('successAlert');
+  
+  publishBtn.addEventListener('click', function() {
+      // 1. Close the Modal
+      const modalElement = document.getElementById('addPropertyModal');
+      const modal = bootstrap.Modal.getInstance(modalElement);
+      modal.hide();
+
+      // 2. Show the Success Alert
+      successAlert.style.display = 'block';
+
+      // 3. Automatically hide the alert after 4 seconds
+      setTimeout(() => {
+          successAlert.style.display = 'none';
+      }, 4000);
+  });
+</script>
+
+    <script src="./js/jqeuery.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/owl.carousel.min.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>

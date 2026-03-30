@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/boxicons.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Verified Agents | Gugent</title>
+    <style>
+        body { background-color: #f8f9fa; }
+        .agent-card {
+            background: white;
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            transition: 0.3s;
+            text-align: center;
+            padding: 20px;
+        }
+        .agent-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .agent-photo {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            border: 3px solid #0d6efd;
+        }
+        .agent-info .name {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #333;
+            text-decoration: none;
+            display: block;
+        }
+        .agent-info .state {
+            color: #6c757d;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+        .rating {
+            color: #ffc107;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+        .verified-badge {
+            background: #e7f1ff;
+            color: #0d6efd;
+            font-size: 10px;
+            padding: 2px 8px;
+            border-radius: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: bold;
+        }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg main-navbar bg-white shadow-sm sticky-top">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">Gugent<span>.</span></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" href="agents.html">Agents</a></li>
+              <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+            <a href="#" class="btn btn-brand ms-lg-3">Easy Rent</a>
+          </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Find a Verified Agent</h2>
+            <p class="text-muted">Connect with trusted professionals vetted by the Gugent team.</p>
+        </div>
+
+        <div class="row g-4">
+            
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="agent-card shadow-sm">
+                    <span class="verified-badge"><i class='bx bxs-badge-check'></i> Verified</span>
+                    <img src="dan.webp" alt="Victor Umoh" class="agent-photo mt-2">
+                    <div class="agent-info">
+                        <a href="agent-profile.html" class="name">Victor Umoh</a>
+                        <p class="state"><i class='bx bx-map'></i> Lagos, Nigeria</p>
+                        <p class="rating"><i class='bx bxs-star'></i> 5.0 (42 Reviews)</p>
+                        <a href="agent-profile.html" class="btn btn-outline-primary btn-sm w-100 mt-3">View Profile</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="agent-card shadow-sm">
+                    <span class="verified-badge"><i class='bx bxs-badge-check'></i> Verified</span>
+                    <img src="dan.webp" alt="Agent" class="agent-photo mt-2">
+                    <div class="agent-info">
+                        <a href="#" class="name">Sarah Johnson</a>
+                        <p class="state"><i class='bx bx-map'></i> Abuja, FCT</p>
+                        <p class="rating"><i class='bx bxs-star'></i> 4.8 (19 Reviews)</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm w-100 mt-3">View Profile</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="agent-card shadow-sm">
+                    <span class="verified-badge"><i class='bx bxs-badge-check'></i> Verified</span>
+                    <img src="dan.webp" alt="Agent" class="agent-photo mt-2">
+                    <div class="agent-info">
+                        <a href="#" class="name">Emeka Okon</a>
+                        <p class="state"><i class='bx bx-map'></i> Uyo, Akwa Ibom</p>
+                        <p class="rating"><i class='bx bxs-star'></i> 4.9 (56 Reviews)</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm w-100 mt-3">View Profile</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="agent-card shadow-sm">
+                    <span class="verified-badge"><i class='bx bxs-badge-check'></i> Verified</span>
+                    <img src="dan.webp" alt="Agent" class="agent-photo mt-2">
+                    <div class="agent-info">
+                        <a href="#" class="name">Blessing Etim</a>
+                        <p class="state"><i class='bx bx-map'></i> Port Harcourt</p>
+                        <p class="rating"><i class='bx bxs-star'></i> 5.0 (12 Reviews)</p>
+                        <a href="#" class="btn btn-outline-primary btn-sm w-100 mt-3">View Profile</a>
+                    </div>
+                </div>
+            </div>
+
+            </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <p class="mb-0">© 2026 Gugent. Trusted Real Estate Solutions.</p>
+    </footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

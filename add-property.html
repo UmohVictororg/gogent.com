@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/boxicons.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>List New Property | Gugent</title>
+    <style>
+        body { background-color: #f4f7f6; }
+        .form-container { max-width: 850px; margin: 40px auto; }
+        .card-form { border: none; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .section-header { border-left: 4px solid #0d6efd; padding-left: 15px; margin-bottom: 25px; margin-top: 35px; }
+        .upload-zone { border: 2px dashed #dee2e6; border-radius: 12px; transition: 0.3s; cursor: pointer; background: #fafafa; }
+        .upload-zone:hover { border-color: #0d6efd; background: #f8f9fc; }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg main-navbar bg-white shadow-sm sticky-top">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">Gugent<span class="text-primary">.</span></a>
+          <div class="ms-auto d-flex align-items-center">
+            <a href="agent-dashboard.html" class="btn btn-outline-primary btn-sm me-2">
+                <i class='bx bx-arrow-back'></i> Dashboard
+            </a>
+          </div>
+        </div>
+    </nav>
+
+    <div class="container form-container">
+        <div class="card card-form p-4 p-md-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">List a New Property</h2>
+                <p class="text-muted">High-quality details help prevent scams and attract verified tenants.</p>
+            </div>
+
+            <form id="mainPropertyForm">
+                <h5 class="fw-bold section-header">Basic Information</h5>
+                <div class="row g-3">
+                    <div class="col-12">
+                        <label class="form-label small fw-bold">Property Title</label>
+                        <input type="text" class="form-control" placeholder="e.g. Luxury 3 Bedroom Apartment with 24/7 Power">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small fw-bold">Price (₦)</label>
+                        <input type="number" class="form-control" placeholder="Annual rent or sale price">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label small fw-bold">Category</label>
+                        <select class="form-select">
+                            <option>For Rent</option>
+                            <option>For Sale</option>
+                            <option>Shortlet</option>
+                        </select>
+                    </div>
+                </div>
+
+                <h5 class="fw-bold section-header">Property Media</h5>
+                <div class="upload-zone p-5 text-center" onclick="document.getElementById('fileInput').click()">
+                    <i class='bx bx-images fs-1 text-primary'></i>
+                    <h6 class="mt-3 fw-bold">Click to upload photos or videos</h6>
+                    <p class="text-muted small">Upload clear shots of the living room, kitchen, and exterior.</p>
+                    <input type="file" id="fileInput" class="d-none" multiple accept="image/*,video/*">
+                </div>
+
+                <h5 class="fw-bold section-header">Property Features</h5>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <label class="form-label small fw-bold">Bedrooms</label>
+                        <input type="number" class="form-control" placeholder="0">
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label small fw-bold">Bathrooms</label>
+                        <input type="number" class="form-control" placeholder="0">
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label small fw-bold">Toilets</label>
+                        <input type="number" class="form-control" placeholder="0">
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label small fw-bold">Location Description</label>
+                        <input type="text" class="form-control" placeholder="Street name, Area, and City (e.g. Osongama Estate, Uyo)">
+                    </div>
+                    <div class="col-12">
+                        <label class="form-label small fw-bold">Full Description</label>
+                        <textarea class="form-control" rows="5" placeholder="Highlight key selling points: security, water source, power reliability, and nearby landmarks."></textarea>
+                    </div>
+                </div>
+
+                <div class="mt-5 p-3 bg-light rounded-3 border">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="verifiedCheck" required>
+                        <label class="form-check-label small" for="verifiedCheck">
+                            I confirm that I have physically inspected this property and the details are 100% accurate.
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mt-5 d-flex gap-2">
+                    <button type="button" class="btn btn-light px-4 py-2 w-100">Save as Draft</button>
+                    <button type="submit" class="btn btn-primary px-4 py-2 w-100">Publish Property</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="text-center py-5">
+        <p class="text-muted small">© 2026 Gugent. Empowering Nigerian Real Estate.</p>
+    </footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

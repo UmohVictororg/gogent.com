@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/boxicons.min.css">
+    <link rel="stylesheet" href="./css/owl.carousel.min.css">
+    <link rel="stylesheet" href="./css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    
+    <title>Gugent | Nigeria's Most Trusted Verified Real Estate Marketplace</title>
+
+    <style>
+        /* Internal Page-Specific Enhancements */
+        :root {
+            --primary-color: #0d6efd;
+            --dark-blue: #051e3c;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(5, 30, 60, 0.8), rgba(5, 30, 60, 0.8)), url('img/hero-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        .search-container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: -50px;
+            position: relative;
+            z-index: 10;
+        }
+        .category-card {
+            border: 1px solid #eee;
+            border-radius: 12px;
+            transition: 0.3s;
+            background: white;
+        }
+        .category-card:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+        .stat-box {
+            border-right: 1px solid #eee;
+        }
+        .stat-box:last-child {
+            border-right: none;
+        }
+        .testimonial-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .mega-footer {
+            background-color: var(--dark-blue);
+            color: #bdc1c6;
+            padding-top: 80px;
+        }
+        .footer-heading {
+            color: white;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+        .footer-link {
+            color: #bdc1c6;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 12px;
+            transition: 0.3s;
+        }
+        .footer-link:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        .app-download-card {
+            background: var(--primary-color);
+            border-radius: 20px;
+            padding: 40px;
+            color: white;
+        }
+        /* Verified Badge Pulse */
+        .pulse-verified {
+            animation: pulse-blue 2s infinite;
+        }
+        @keyframes pulse-blue {
+            0% { box-shadow: 0 0 0 0 rgba(13, 110, 253, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(13, 110, 253, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(13, 110, 253, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="bg-primary text-white py-2 d-none d-lg-block">
+        <div class="container d-flex justify-content-between align-items-center">
+            <span class="small"><i class='bx bxs-megaphone'></i> New: All agents in Lagos must now undergo NIN verification.</span>
+            <div class="small">
+                <a href="verification.html" class="text-white text-decoration-none me-3 border-end pe-3">Trust Standard</a>
+                <a href="#" class="text-white text-decoration-none"><i class='bx bxl-whatsapp'></i> Support: +234 808 500 7849</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html">Gugent<span class="text-primary">.</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item px-2"><a class="nav-link active fw-semibold" href="index.html">Home</a></li>
+                    <li class="nav-item px-2"><a class="nav-link fw-semibold" href="properties.html">Properties</a></li>
+                    <li class="nav-item px-2"><a class="nav-link fw-semibold" href="agents.html">Verified Agents</a></li>
+                    <li class="nav-item px-2"><a class="nav-link fw-semibold" href="compare.html">Compare</a></li>
+                    <li class="nav-item dropdown px-2">
+                        <a class="nav-link dropdown-toggle fw-semibold" href="#" id="moreDropdown" data-bs-toggle="dropdown">Resources</a>
+                        <ul class="dropdown-menu border-0 shadow-sm p-3">
+                            <li><a class="dropdown-item rounded-2" href="verification.html">Verification Guide</a></li>
+                            <li><a class="dropdown-item rounded-2" href="inspections.html">Booking Inspections</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item rounded-2" href="#">Rental Scams Warning</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="login.html" class="btn btn-link text-decoration-none text-dark fw-bold me-2">Login</a>
+                    <a href="register.html" class="btn btn-primary px-4 rounded-pill fw-bold">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <span class="badge bg-primary px-3 py-2 rounded-pill mb-3">#1 TRUSTED PLATFORM IN NIGERIA</span>
+                    <h1 class="display-3 fw-bold mb-4">The Safest Way to Rent <br> Houses in Nigeria.</h1>
+                    <p class="lead mb-5 opacity-90">Tired of fake agents? We physically verify every house and manually vet every agent before they can post a listing.</p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="#listings" class="btn btn-primary btn-lg px-5 py-3 rounded-3">Browse Houses</a>
+                        <a href="verification.html" class="btn btn-outline-light btn-lg px-5 py-3 rounded-3">How We Verify</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="container">
+        <div class="search-container shadow-lg border">
+            <form class="row g-3">
+                <div class="col-lg-3 col-md-6 border-end">
+                    <label class="form-label text-muted small fw-bold">LOCATION</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-transparent border-0 ps-0"><i class='bx bx-map text-primary'></i></span>
+                        <select class="form-select border-0 shadow-none fw-bold">
+                            <option selected>Lagos, Nigeria</option>
+                            <option>Uyo, Akwa Ibom</option>
+                            <option>Abuja, FCT</option>
+                            <option>Port Harcourt</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 border-end">
+                    <label class="form-label text-muted small fw-bold">PROPERTY TYPE</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-transparent border-0 ps-0"><i class='bx bx-home-alt text-primary'></i></span>
+                        <select class="form-select border-0 shadow-none fw-bold">
+                            <option selected>Self Contain</option>
+                            <option>2 Bedroom Flat</option>
+                            <option>3 Bedroom Flat</option>
+                            <option>Duplex</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 border-end">
+                    <label class="form-label text-muted small fw-bold">BUDGET (ANNUAL)</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-transparent border-0 ps-0"><i class='bx bx-wallet text-primary'></i></span>
+                        <select class="form-select border-0 shadow-none fw-bold">
+                            <option selected>₦500k - ₦1.5M</option>
+                            <option>₦1.5M - ₦3M</option>
+                            <option>₦3M - ₦10M</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 d-flex align-items-center">
+                    <button class="btn btn-primary w-100 py-3 fw-bold shadow">Search Now</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-3 stat-box">
+                    <h2 class="fw-bold text-primary">2,500+</h2>
+                    <p class="text-muted mb-0 small text-uppercase fw-bold">Verified Listings</p>
+                </div>
+                <div class="col-md-3 stat-box">
+                    <h2 class="fw-bold text-primary">850+</h2>
+                    <p class="text-muted mb-0 small text-uppercase fw-bold">Vetted Agents</p>
+                </div>
+                <div class="col-md-3 stat-box">
+                    <h2 class="fw-bold text-primary">12k+</h2>
+                    <p class="text-muted mb-0 small text-uppercase fw-bold">Happy Tenants</p>
+                </div>
+                <div class="col-md-3 stat-box border-0">
+                    <h2 class="fw-bold text-primary">0%</h2>
+                    <p class="text-muted mb-0 small text-uppercase fw-bold">Fraud Rate on Gugent</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light" id="listings">
+        <div class="container">
+            <div class="row align-items-end mb-5">
+                <div class="col-md-6">
+                    <span class="text-primary fw-bold text-uppercase small">Recent Additions</span>
+                    <h2 class="fw-bold display-6">Featured Verified Homes</h2>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="properties.html" class="btn btn-outline-primary px-4">View All Properties <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden bg-white">
+                        <div class="position-relative">
+                            <img src="img/house1.webp" class="img-fluid w-100" style="height: 280px; object-fit: cover;" alt="Property">
+                            <div class="position-absolute top-0 start-0 m-3 d-flex flex-column gap-2">
+                                <span class="badge bg-success pulse-verified shadow"><i class='bx bxs-check-shield'></i> Verified</span>
+                                <span class="badge bg-primary shadow">Serviced</span>
+                            </div>
+                            <div class="position-absolute bottom-0 end-0 m-3">
+                                <button class="btn btn-white btn-sm shadow-sm rounded-pill px-3" onclick="location.href='compare.html'"><i class='bx bx-git-compare'></i> Compare</button>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h5 class="fw-bold mb-0">Luxury 3 Bed Flat</h5>
+                                <h5 class="text-primary fw-bold mb-0">₦2.5M<small class="text-muted small">/yr</small></h5>
+                            </div>
+                            <p class="text-muted small"><i class='bx bx-map text-primary'></i> Shelter Afrique Estate, Uyo</p>
+                            <div class="row g-2 border-top border-bottom py-3 my-3 text-center">
+                                <div class="col-4 border-end">
+                                    <div class="small fw-bold">3 Rooms</div>
+                                    <div class="text-muted extra-small">Bedrooms</div>
+                                </div>
+                                <div class="col-4 border-end">
+                                    <div class="small fw-bold">4 Baths</div>
+                                    <div class="text-muted extra-small">Bathrooms</div>
+                                </div>
+                                <div class="col-4">
+                                    <div class="small fw-bold">24/7</div>
+                                    <div class="text-muted extra-small">Power</div>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-between">
+                                <div class="d-flex align-items-center">
+                                    <img src="dan.webp" class="rounded-circle me-2" style="width:30px; height:30px; object-fit:cover;">
+                                    <span class="small fw-bold">Victor Umoh</span>
+                                </div>
+                                <a href="property-details.html" class="btn btn-primary btn-sm px-3">View Listing</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden bg-white">
+                        <div class="position-relative">
+                            <img src="img/house2.jpg" class="img-fluid w-100" style="height: 280px; object-fit: cover;" alt="Property">
+                            <div class="position-absolute top-0 start-0 m-3 d-flex flex-column gap-2">
+                                <span class="badge bg-success pulse-verified shadow"><i class='bx bxs-check-shield'></i> Verified</span>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between mb-2">
+                                <h5 class="fw-bold mb-0">Modern Studio Apt</h5>
+                                <h5 class="text-primary fw-bold mb-0">₦800k<small class="text-muted small">/yr</small></h5>
+                            </div>
+                            <p class="text-muted small"><i class='bx bx-map text-primary'></i> Lekki Phase 1, Lagos</p>
+                            <div class="row g-2 border-top border-bottom py-3 my-3 text-center">
+                                <div class="col-4 border-end"><div class="small fw-bold">1 Room</div></div>
+                                <div class="col-4 border-end"><div class="small fw-bold">1 Bath</div></div>
+                                <div class="col-4"><div class="small fw-bold">Borehole</div></div>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-between">
+                                <div class="d-flex align-items-center">
+                                    <img src="dan.webp" class="rounded-circle me-2" style="width:30px; height:30px; object-fit:cover;">
+                                    <span class="small fw-bold">Sarah Jones</span>
+                                </div>
+                                <a href="property-details.html" class="btn btn-primary btn-sm px-3">View Listing</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Work with Verified Professionals</h2>
+                <p class="text-muted">Avoid roadside agents. Our agents are verified with Government IDs (NIN/CAC).</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 text-center shadow-sm p-4 rounded-4 category-card">
+                        <img src="dan.webp" class="rounded-circle mx-auto mb-3" style="width:90px; height:90px; object-fit:cover; border: 3px solid #0d6efd;">
+                        <h6 class="fw-bold mb-1">Victor Umoh</h6>
+                        <span class="text-primary small fw-bold">Super Agent (Lagos)</span>
+                        <div class="text-warning my-2"><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i><i class='bx bxs-star'></i></div>
+                        <p class="text-muted small">Specialized in Luxury apartments in Lekki and Ikeja.</p>
+                        <button class="btn btn-outline-primary btn-sm w-100">Contact Agent</button>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-5">What our users say</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card p-4 border-0 shadow-sm rounded-4">
+                        <i class='bx bxs-quote-left text-primary display-4 mb-3 opacity-25'></i>
+                        <p class="text-muted italic">"I was almost scammed in Uyo until I used Gugent. The property I saw online was exactly what I saw in person."</p>
+                        <div class="d-flex align-items-center justify-content-center mt-3">
+                            <img src="dan.webp" class="testimonial-img me-2">
+                            <div class="text-start">
+                                <h6 class="mb-0 fw-bold">Emeka Obi</h6>
+                                <small class="text-muted">Tenant in Uyo</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="app-download-card shadow">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <h2 class="fw-bold display-5 mb-3">Gugent is better on our Mobile App</h2>
+                        <p class="mb-4 lead">Get instant notifications when new verified houses in your preferred location hit the market.</p>
+                        <div class="d-flex gap-3">
+                            <button class="btn btn-dark btn-lg px-4 py-3"><i class='bx bxl-play-store'></i> Play Store</button>
+                            <button class="btn btn-dark btn-lg px-4 py-3"><i class='bx bxl-apple'></i> App Store</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 text-center d-none d-lg-block">
+                        <img src="img/phone-mockup.png" class="img-fluid" style="max-height: 400px;" alt="App Mockup">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-5">Frequently Asked Questions</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion accordion-flush shadow-sm rounded-4" id="faqAccordion">
+                        <div class="accordion-item border-bottom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button fw-bold py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    How do I know a house is real?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Every listing with a "Verified" badge has been physically visited by a Gugent Field officer. We verify the landlord's existence and the current state of the property.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border-bottom">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed fw-bold py-3" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Can I pay through the platform?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body text-muted">
+                                    Yes, we provide a secure Escrow payment system. Your money is only released to the agent/landlord after you have signed the tenancy agreement and received your keys.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mega-footer">
+        <div class="container pb-5">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <h3 class="fw-bold text-white mb-4">Gugent<span class="text-primary">.</span></h3>
+                    <p class="mb-4">Ending the era of fake property agents in Nigeria. We bring transparency, trust, and speed to the rental market.</p>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="text-white opacity-75"><i class='bx bxl-facebook-circle'></i></a>
+                        <a href="#" class="text-white opacity-75"><i class='bx bxl-twitter'></i></a>
+                        <a href="#" class="text-white opacity-75"><i class='bx bxl-instagram'></i></a>
+                        <a href="#" class="text-white opacity-75"><i class='bx bxl-linkedin-square'></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="footer-heading">Company</h5>
+                    <a href="#" class="footer-link">About Us</a>
+                    <a href="verification.html" class="footer-link">Verification</a>
+                    <a href="agents.html" class="footer-link">Our Agents</a>
+                    <a href="#" class="footer-link">Contact</a>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5 class="footer-heading">Services</h5>
+                    <a href="properties.html" class="footer-link">Buy a Home</a>
+                    <a href="properties.html" class="footer-link">Rent a Flat</a>
+                    <a href="inspections.html" class="footer-link">Book Tour</a>
+                    <a href="compare.html" class="footer-link">Compare Tool</a>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="footer-heading">Newsletter</h5>
+                    <p class="small">Get the latest verified listings in your inbox.</p>
+                    <form class="input-group">
+                        <input type="email" class="form-control bg-dark border-secondary text-white" placeholder="Email Address">
+                        <button class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="border-top border-secondary py-4 text-center">
+          <p class="mb-0 small opacity-50">© 2026 Gugent Real Estate Marketplace. Designed for Nigeria.</p>
+        </div>
+    </footer>
+
+    <script src="./js/jqeuery.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/owl.carousel.min.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/boxicons.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Manage Inspections | Gugent</title>
+    <style>
+        :root { --accent: #0d6efd; }
+        body { background-color: #f4f7f6; }
+        .inspection-card { border: none; border-radius: 12px; transition: 0.3s; }
+        .inspection-card:hover { box-shadow: 0 8px 25px rgba(0,0,0,0.05); }
+        .status-pill { font-size: 11px; padding: 4px 12px; border-radius: 20px; font-weight: bold; }
+        .status-pending { background: #fff3cd; color: #856404; }
+        .status-confirmed { background: #d1e7dd; color: #0f5132; }
+        .calendar-sidebar { background: white; border-radius: 12px; height: fit-content; }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+      <div class="container-fluid px-4">
+        <a class="navbar-brand fw-bold" href="index.html">Gugent<span class="text-primary">.</span></a>
+        <div class="ms-auto d-flex align-items-center">
+            <span class="me-3 d-none d-md-inline text-muted small">ID: GUG-2026-042</span>
+            <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 35px; height: 35px;">JD</div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid">
+      <div class="row">
+        
+        <nav class="col-md-3 col-lg-2 d-md-block bg-white sidebar vh-100 border-end p-0 collapse shadow-sm">
+          <div class="position-sticky pt-4">
+            <ul class="nav flex-column mb-4">
+              <li class="nav-item">
+                <a class="nav-link py-3 px-4 text-dark" href="agent-dashboard.html"><i class='bx bx-grid-alt me-2'></i> Dashboard</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active py-3 px-4 bg-light fw-bold text-primary" href="#"><i class='bx bx-calendar-check me-2'></i> Inspections</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link py-3 px-4 text-dark" href="#"><i class='bx bx-message-square-detail me-2'></i> Messages</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 py-4">
+          
+          <div class="row">
+              <div class="col-lg-8">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <h2 class="fw-bold">Scheduled Inspections</h2>
+                    <button class="btn btn-primary btn-sm"><i class='bx bx-plus'></i> Schedule New</button>
+                </div>
+
+                <div class="card inspection-card shadow-sm mb-3">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-2 text-center border-end">
+                                <h4 class="fw-bold mb-0">24</h4>
+                                <span class="text-muted small">MARCH</span>
+                            </div>
+                            <div class="col-md-6 ps-md-4">
+                                <h6 class="fw-bold mb-1">Luxury 3 Bedroom Flat</h6>
+                                <p class="text-muted small mb-0"><i class='bx bx-user'></i> Client: Emeka Obi</p>
+                                <p class="text-muted small"><i class='bx bx-time'></i> 10:30 AM - 11:30 AM</p>
+                            </div>
+                            <div class="col-md-4 text-md-end">
+                                <span class="status-pill status-confirmed mb-2 d-inline-block">CONFIRMED</span>
+                                <div>
+                                    <button class="btn btn-outline-secondary btn-sm me-1">Reschedule</button>
+                                    <button class="btn btn-danger btn-sm"><i class='bx bx-trash'></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card inspection-card shadow-sm mb-3">
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-2 text-center border-end">
+                                <h4 class="fw-bold mb-0">26</h4>
+                                <span class="text-muted small">MARCH</span>
+                            </div>
+                            <div class="col-md-6 ps-md-4">
+                                <h6 class="fw-bold mb-1">Studio Apartment</h6>
+                                <p class="text-muted small mb-0"><i class='bx bx-user'></i> Client: Sarah Adams</p>
+                                <p class="text-muted small"><i class='bx bx-time'></i> 02:00 PM - 03:00 PM</p>
+                            </div>
+                            <div class="col-md-4 text-md-end">
+                                <span class="status-pill status-pending mb-2 d-inline-block">WAITING APPROVAL</span>
+                                <div>
+                                    <button class="btn btn-success btn-sm me-1">Approve</button>
+                                    <button class="btn btn-outline-danger btn-sm">Decline</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+              </div>
+
+              <div class="col-lg-4 mt-4 mt-lg-0">
+                  <div class="calendar-sidebar p-4 shadow-sm">
+                      <h6 class="fw-bold mb-3">This Week's Summary</h6>
+                      <div class="d-flex justify-content-between mb-2">
+                          <span class="small text-muted">Total Inspections</span>
+                          <span class="small fw-bold">12</span>
+                      </div>
+                      <div class="d-flex justify-content-between mb-2">
+                        <span class="small text-muted">Pending Tasks</span>
+                        <span class="small fw-bold text-danger">3</span>
+                    </div>
+                    <hr>
+                    <div class="p-3 bg-light rounded-3">
+                        <p class="small mb-1 fw-bold"><i class='bx bx-info-circle text-primary'></i> Tip for Agents</p>
+                        <p class="text-muted" style="font-size: 11px;">Always confirm 2 hours before the inspection to avoid "no-shows".</p>
+                    </div>
+                  </div>
+              </div>
+          </div>
+
+        </main>
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>

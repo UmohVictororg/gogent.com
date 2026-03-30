@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/boxicons.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Trust & Verification | Gugent</title>
+    <style>
+        .verification-hero { background: linear-gradient(rgba(13, 110, 253, 0.9), rgba(13, 110, 253, 0.8)), url('img/hero-bg.jpg'); background-size: cover; color: white; padding: 80px 0; }
+        .v-card { border: none; border-radius: 15px; transition: 0.3s; height: 100%; }
+        .v-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .icon-box { width: 60px; height: 60px; background: #e7f1ff; color: #0d6efd; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 20px; }
+        .step-number { position: absolute; top: -15px; left: 20px; background: #0d6efd; color: white; width: 35px; height: 35px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+    </style>
+  </head>
+  <body>
+
+    <nav class="navbar navbar-expand-lg main-navbar bg-white shadow-sm sticky-top">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">Gugent<span>.</span></a>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link active" href="#">Trust Center</a></li>
+              <li class="nav-item"><a class="nav-link" href="agents.html">Verified Agents</a></li>
+            </ul>
+            <a href="register.html" class="btn btn-brand ms-lg-3">Join as Agent</a>
+          </div>
+        </div>
+    </nav>
+
+    <section class="verification-hero text-center">
+        <div class="container">
+            <h1 class="fw-bold display-5">The Gugent Trust Standard</h1>
+            <p class="lead">We are ending the agent crisis by ensuring every home and every agent is 100% real.</p>
+        </div>
+    </section>
+
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">How We Verify</h2>
+                <p class="text-muted">Our 3-step process to protect tenants and buyers.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card v-card p-4 shadow-sm position-relative">
+                        <div class="step-number shadow">1</div>
+                        <div class="icon-box"><i class='bx bx-id-card'></i></div>
+                        <h5 class="fw-bold">Identity Check</h5>
+                        <p class="text-muted small">Every agent must submit a government-issued ID (NIN/Driver's License) which we verify before they can list.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card v-card p-4 shadow-sm position-relative">
+                        <div class="step-number shadow">2</div>
+                        <div class="icon-box"><i class='bx bx-building-house'></i></div>
+                        <h5 class="fw-bold">Physical Inspection</h5>
+                        <p class="text-muted small">Our "Gugent Inspectors" visit top-tier properties to ensure the pictures match the reality.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card v-card p-4 shadow-sm position-relative">
+                        <div class="step-number shadow">3</div>
+                        <div class="icon-box"><i class='bx bx-badge-check'></i></div>
+                        <h5 class="fw-bold">The Shield Badge</h5>
+                        <p class="text-muted small">Once verified, properties get the <span class="text-primary fw-bold">Verified Shield</span>, giving users peace of mind.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-lg p-4 p-md-5 rounded-4">
+                        <h3 class="fw-bold mb-4 text-center">Get Your Verified Badge</h3>
+                        <form>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold small">Full Business Name</label>
+                                <input type="text" class="form-control" placeholder="e.g. Victor Umoh Real Estate">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label fw-bold small">Upload Business License / ID</label>
+                                <input type="file" class="form-control">
+                                <div class="form-text">Accepted: CAC documents, NIN, or LASRERA (for Lagos agents).</div>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label fw-bold small">Office Address</label>
+                                <textarea class="form-control" rows="2" placeholder="Full physical office location"></textarea>
+                            </div>
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary py-3 fw-bold">Submit for Review</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p class="mb-0">© 2026 Gugent. Fighting Real Estate Fraud in Nigeria.</p>
+    </footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
