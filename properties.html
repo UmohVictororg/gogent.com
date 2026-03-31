@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse verified rental properties across Nigeria. Every listing physically inspected by Gugent.">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/bootstrap-icons.css">
+    <link rel="stylesheet" href="./css/boxicons.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Verified Properties | Gugent</title>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html">Gugent<span class="text-primary">.</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item px-2"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+                    <li class="nav-item px-2"><a class="nav-link active fw-semibold" href="properties.html">Properties</a></li>
+                    <li class="nav-item px-2"><a class="nav-link fw-semibold" href="agents.html">Verified Agents</a></li>
+                    <li class="nav-item px-2"><a class="nav-link fw-semibold" href="compare.html">Compare</a></li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="login.html" class="btn btn-link text-decoration-none text-dark fw-bold me-2">Login</a>
+                    <a href="register.html" class="btn btn-primary px-4 rounded-pill fw-bold">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-primary text-white py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="fw-bold display-6 mb-2">Browse Verified Properties</h1>
+                    <p class="opacity-75 mb-0">Every listing below has been physically inspected by the Gugent team.</p>
+                </div>
+                <div class="col-lg-6 text-lg-end mt-3 mt-lg-0">
+                    <span class="badge bg-white text-primary px-3 py-2 fw-bold me-2">2,500+ Listings</span>
+                    <span class="badge bg-white text-success px-3 py-2 fw-bold">All Verified</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-4">
+        <div class="container">
+            <div class="card border-0 shadow-sm rounded-4 p-4 mb-4">
+                <form class="row g-3 align-items-end">
+                    <div class="col-lg-3 col-md-6">
+                        <label class="form-label fw-bold small text-uppercase">Location</label>
+                        <select class="form-select py-2">
+                            <option selected>All Locations</option>
+                            <option>Lagos, Nigeria</option>
+                            <option>Uyo, Akwa Ibom</option>
+                            <option>Abuja, FCT</option>
+                            <option>Port Harcourt</option>
+                            <option>Enugu</option>
+                            <option>Calabar</option>
+                        </select>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <label class="form-label fw-bold small text-uppercase">Type</label>
+                        <select class="form-select py-2">
+                            <option selected>All Types</option>
+                            <option>Self Contain</option>
+                            <option>1 Bedroom</option>
+                            <option>2 Bedroom</option>
+                            <option>3 Bedroom</option>
+                            <option>Duplex</option>
+                            <option>Shortlet</option>
+                        </select>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <label class="form-label fw-bold small text-uppercase">Min Budget</label>
+                        <select class="form-select py-2">
+                            <option selected>No Min</option>
+                            <option>₦200,000</option>
+                            <option>₦500,000</option>
+                            <option>₦1,000,000</option>
+                            <option>₦2,000,000</option>
+                        </select>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <label class="form-label fw-bold small text-uppercase">Max Budget</label>
+                        <select class="form-select py-2">
+                            <option selected>No Max</option>
+                            <option>₦500,000</option>
+                            <option>₦1,500,000</option>
+                            <option>₦3,000,000</option>
+                            <option>₦10,000,000</option>
+                        </select>
+                    </div>
+                    <div class="col-lg-3 col-md-12">
+                        <button type="button" class="btn btn-primary w-100 py-2 fw-bold"><i class='bx bx-search me-1'></i> Search Properties</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <p class="text-muted mb-0 small">Showing <strong>8</strong> of <strong>2,500+</strong> verified properties</p>
+                <div class="d-flex align-items-center gap-2">
+                    <span class="small text-muted d-none d-md-inline">Sort by:</span>
+                    <select class="form-select form-select-sm w-auto">
+                        <option>Newest First</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Most Popular</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden listing-card bg-white">
+                        <div class="img-wrapper position-relative">
+                            <img src="img/house1.webp" class="card-img-top" alt="Luxury 3 Bed Flat">
+                            <div class="position-absolute top-0 start-0 m-3 d-flex flex-column gap-1">
+                                <span class="badge bg-success"><i class='bx bxs-check-shield'></i> Verified</span>
+                                <span class="badge bg-primary">Serviced</span>
+                            </div>
+                            <div class="position-absolute top-0 end-0 m-3">
+                                <button class="btn btn-white btn-sm shadow-sm rounded-circle" style="width:35px;height:35px;" onclick="this.innerHTML=this.innerHTML.includes('bx-heart')?'<i class=\'bx bxs-heart text-danger\'></i>':'<i class=\'bx bx-heart\'></i>'; showToast('Updated favorites!','success')"><i class='bx bx-heart'></i></button>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between mb-1">
+                                <h6 class="fw-bold mb-0">Luxury 3 Bed Flat</h6>
+                                <h6 class="text-primary fw-bold mb-0">₦2.5M<small class="text-muted fw-normal">/yr</small></h6>
+                            </div>
+                            <p class="text-muted small mb-3"><i class='bx bx-map text-primary'></i> Shelter Afrique Estate, Uyo</p>
+                            <div class="d-flex gap-3 text-muted small mb-3">
+                                <span><i class='bx bx-bed'></i> 3 Beds</span>
+                                <span><i class='bx bx-bath'></i> 4 Baths</span>
+                                <span><i class='bx bx-bolt-circle'></i> 24/7 Power</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <div class="d-flex align-items-center">
+                                    <img src="dan.webp" class="rounded-circle me-2" style="width:25px;height:25px;object-fit:cover;" alt="Agent">
+                                    <span class="small fw-bold">Victor Umoh</span>
+                                </div>
+                                <a href="property-details.html" class="btn btn-primary btn-sm px-3">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden listing-card bg-white">
+                        <div class="img-wrapper position-relative">
+                            <img src="img/house2.jpg" class="card-img-top" alt="Modern Studio">
+                            <div class="position-absolute top-0 start-0 m-3">
+                                <span class="badge bg-success"><i class='bx bxs-check-shield'></i> Verified</span>
+                            </div>
+                            <div class="position-absolute top-0 end-0 m-3">
+                                <button class="btn btn-white btn-sm shadow-sm rounded-circle" style="width:35px;height:35px;" onclick="this.innerHTML=this.innerHTML.includes('bx-heart')?'<i class=\'bx bxs-heart text-danger\'></i>':'<i class=\'bx bx-heart\'></i>'; showToast('Updated favorites!','success')"><i class='bx bx-heart'></i></button>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between mb-1">
+                                <h6 class="fw-bold mb-0">Modern Studio Apt</h6>
+                                <h6 class="text-primary fw-bold mb-0">₦800k<small class="text-muted fw-normal">/yr</small></h6>
+                            </div>
+                            <p class="text-muted small mb-3"><i class='bx bx-map text-primary'></i> Lekki Phase 1, Lagos</p>
+                            <div class="d-flex gap-3 text-muted small mb-3">
+                                <span><i class='bx bx-bed'></i> 1 Bed</span>
+                                <span><i class='bx bx-bath'></i> 1 Bath</span>
+                                <span><i class='bx bx-droplet'></i> Borehole</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <div class="d-flex align-items-center">
+                                    <img src="dan.webp" class="rounded-circle me-2" style="width:25px;height:25px;object-fit:cover;" alt="Agent">
+                                    <span class="small fw-bold">Sarah Jones</span>
+                                </div>
+                                <a href="property-details.html" class="btn btn-primary btn-sm px-3">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden listing-card bg-white">
+                        <div class="img-wrapper position-relative">
+                            <img src="img/house3.jpg" class="card-img-top" alt="Executive Duplex">
+                            <div class="position-absolute top-0 start-0 m-3 d-flex flex-column gap-1">
+                                <span class="badge bg-success"><i class='bx bxs-check-shield'></i> Verified</span>
+                                <span class="badge bg-warning text-dark">Premium</span>
+                            </div>
+                            <div class="position-absolute top-0 end-0 m-3">
+                                <button class="btn btn-white btn-sm shadow-sm rounded-circle" style="width:35px;height:35px;" onclick="this.innerHTML=this.innerHTML.includes('bx-heart')?'<i class=\'bx bxs-heart text-danger\'></i>':'<i class=\'bx bx-heart\'></i>'; showToast('Updated favorites!','success')"><i class='bx bx-heart'></i></button>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between mb-1">
+                                <h6 class="fw-bold mb-0">Executive 4 Bed Duplex</h6>
+                                <h6 class="text-primary fw-bold mb-0">₦4.5M<small class="text-muted fw-normal">/yr</small></h6>
+                            </div>
+                            <p class="text-muted small mb-3"><i class='bx bx-map text-primary'></i> Osongama Estate, Uyo</p>
+                            <div class="d-flex gap-3 text-muted small mb-3">
+                                <span><i class='bx bx-bed'></i> 4 Beds</span>
+                                <span><i class='bx bx-bath'></i> 5 Baths</span>
+                                <span><i class='bx bx-bolt-circle'></i> 24/7 Power</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <div class="d-flex align-items-center">
+                                    <img src="dan.webp" class="rounded-circle me-2" style="width:25px;height:25px;object-fit:cover;" alt="Agent">
+                                    <span class="small fw-bold">Emeka Okon</span>
+                                </div>
+                                <a href="property-details.html" class="btn btn-primary btn-sm px-3">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden listing-card bg-white">
+                        <div class="img-wrapper position-relative">
+                            <img src="img/house2.jpg" class="card-img-top" alt="2 Bedroom Flat">
+                            <div class="position-absolute top-0 start-0 m-3">
+                                <span class="badge bg-success"><i class='bx bxs-check-shield'></i> Verified</span>
+                            </div>
+                            <div class="position-absolute top-0 end-0 m-3">
+                                <button class="btn btn-white btn-sm shadow-sm rounded-circle" style="width:35px;height:35px;" onclick="this.innerHTML=this.innerHTML.includes('bx-heart')?'<i class=\'bx bxs-heart text-danger\'></i>':'<i class=\'bx bx-heart\'></i>'; showToast('Updated favorites!','success')"><i class='bx bx-heart'></i></button>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between mb-1">
+                                <h6 class="fw-bold mb-0">2 Bedroom Apartment</h6>
+                                <h6 class="text-primary fw-bold mb-0">₦650k<small class="text-muted fw-normal">/yr</small></h6>
+                            </div>
+                            <p class="text-muted small mb-3"><i class='bx bx-map text-primary'></i> Ikeja GRA, Lagos</p>
+                            <div class="d-flex gap-3 text-muted small mb-3">
+                                <span><i class='bx bx-bed'></i> 2 Beds</span>
+                                <span><i class='bx bx-bath'></i> 2 Baths</span>
+                                <span><i class='bx bx-droplet'></i> Borehole</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <div class="d-flex align-items-center">
+                                    <img src="dan.webp" class="rounded-circle me-2" style="width:25px;height:25px;object-fit:cover;" alt="Agent">
+                                    <span class="small fw-bold">Blessing Etim</span>
+                                </div>
+                                <a href="property-details.html" class="btn btn-primary btn-sm px-3">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden listing-card bg-white">
+                        <div class="img-wrapper position-relative">
+                            <img src="img/house1.webp" class="card-img-top" alt="Self Contain">
+                            <div class="position-absolute top-0 start-0 m-3">
+                                <span class="badge bg-success"><i class='bx bxs-check-shield'></i> Verified</span>
+                            </div>
+                            <div class="position-absolute top-0 end-0 m-3">
+                                <button class="btn btn-white btn-sm shadow-sm rounded-circle" style="width:35px;height:35px;" onclick="this.innerHTML=this.innerHTML.includes('bx-heart')?'<i class=\'bx bxs-heart text-danger\'></i>':'<i class=\'bx bx-heart\'></i>'; showToast('Updated favorites!','success')"><i class='bx bx-heart'></i></button>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between mb-1">
+                                <h6 class="fw-bold mb-0">Executive Self Contain</h6>
+                                <h6 class="text-primary fw-bold mb-0">₦350k<small class="text-muted fw-normal">/yr</small></h6>
+                            </div>
+                            <p class="text-muted small mb-3"><i class='bx bx-map text-primary'></i> Wuse 2, Abuja</p>
+                            <div class="d-flex gap-3 text-muted small mb-3">
+                                <span><i class='bx bx-bed'></i> 1 Bed</span>
+                                <span><i class='bx bx-bath'></i> 1 Bath</span>
+                                <span><i class='bx bx-car'></i> Parking</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <div class="d-flex align-items-center">
+                                    <img src="dan.webp" class="rounded-circle me-2" style="width:25px;height:25px;object-fit:cover;" alt="Agent">
+                                    <span class="small fw-bold">Sarah Johnson</span>
+                                </div>
+                                <a href="property-details.html" class="btn btn-primary btn-sm px-3">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 fade-up">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden listing-card bg-white">
+                        <div class="img-wrapper position-relative">
+                            <img src="img/house3.jpg" class="card-img-top" alt="3 Bed Flat Abuja">
+                            <div class="position-absolute top-0 start-0 m-3 d-flex flex-column gap-1">
+                                <span class="badge bg-success"><i class='bx bxs-check-shield'></i> Verified</span>
+                                <span class="badge bg-info text-white">New</span>
+                            </div>
+                            <div class="position-absolute top-0 end-0 m-3">
+                                <button class="btn btn-white btn-sm shadow-sm rounded-circle" style="width:35px;height:35px;" onclick="this.innerHTML=this.innerHTML.includes('bx-heart')?'<i class=\'bx bxs-heart text-danger\'></i>':'<i class=\'bx bx-heart\'></i>'; showToast('Updated favorites!','success')"><i class='bx bx-heart'></i></button>
+                            </div>
+                        </div>
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between mb-1">
+                                <h6 class="fw-bold mb-0">3 Bed Flat, Maitama</h6>
+                                <h6 class="text-primary fw-bold mb-0">₦3.2M<small class="text-muted fw-normal">/yr</small></h6>
+                            </div>
+                            <p class="text-muted small mb-3"><i class='bx bx-map text-primary'></i> Maitama District, Abuja</p>
+                            <div class="d-flex gap-3 text-muted small mb-3">
+                                <span><i class='bx bx-bed'></i> 3 Beds</span>
+                                <span><i class='bx bx-bath'></i> 3 Baths</span>
+                                <span><i class='bx bx-bolt-circle'></i> 24/7 Power</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <div class="d-flex align-items-center">
+                                    <img src="dan.webp" class="rounded-circle me-2" style="width:25px;height:25px;object-fit:cover;" alt="Agent">
+                                    <span class="small fw-bold">Sarah Johnson</span>
+                                </div>
+                                <a href="property-details.html" class="btn btn-primary btn-sm px-3">View</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-primary px-5 py-3 fw-bold rounded-3" onclick="showToast('Loading more properties...', 'info')">
+                    <i class='bx bx-loader-alt me-1'></i> Load More Properties
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 bg-primary text-white text-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <h3 class="fw-bold mb-2">Can't find what you're looking for?</h3>
+                    <p class="opacity-75 mb-4">Tell us your requirements and we'll match you with a verified agent in your area.</p>
+                    <a href="register.html" class="btn btn-light fw-bold px-4 py-3 rounded-3 text-primary">Create Free Account</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-md-start mb-2 mb-md-0">
+                    <a href="index.html" class="text-white text-decoration-none fw-bold fs-5">Gugent<span class="text-primary">.</span></a>
+                </div>
+                <div class="col-md-4">
+                    <p class="mb-0 small opacity-50">&copy; 2026 Gugent. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <a href="#" class="text-white opacity-50 me-3"><i class='bx bxl-facebook-circle fs-5'></i></a>
+                    <a href="#" class="text-white opacity-50 me-3"><i class='bx bxl-twitter fs-5'></i></a>
+                    <a href="#" class="text-white opacity-50"><i class='bx bxl-instagram fs-5'></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/app.js"></script>
+</body>
+</html>
